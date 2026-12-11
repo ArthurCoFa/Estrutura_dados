@@ -11,7 +11,9 @@
 // Definição de constantes //
 /////////////////////////////
 
-#define QTD_VERTICES 1446
+#define QTD_VERTICES 1447
+// Max vertices Linux 1446
+// Max vertices MacOs 1447
 
 /////////////////////////////////
 // Função que constroi o grafo //
